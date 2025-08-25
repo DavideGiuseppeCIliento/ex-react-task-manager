@@ -4,7 +4,7 @@ import { memo } from "react";
 import TaskRow from "../components/TaskRow";
 
 function TaskList() {
-  const { posts, loading } = useContext(ApiContext); // 🔹 Leggo i dati dal context
+  const { posts, loading } = useContext(ApiContext); // Leggo i dati dal context
   if (loading) return <p>Caricamento...</p>;
 
   return (
@@ -27,6 +27,7 @@ function TaskList() {
                     title={post.title}
                     status={post.status}
                     createdAt={post.createdAt}
+                    id={post.id}
                   />
                 </tr>
               ))}
